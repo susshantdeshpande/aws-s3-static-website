@@ -2,7 +2,7 @@
 
 ## 📸 Project Preview
 
-![S3 Static Website](s3-static-website.png)
+![S3 Static Website](s3-static-website.jpeg)
 
 ---
 
